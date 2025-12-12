@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html" style="color: var(--primary-green);">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h1>Welcome Back</h1>
+        <p>Login to your IdeaLink account</p>
+        
+        <form onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" placeholder="your.email@example.com">
+            </div>
+
+            <div class="form-group">
+                <label>Password *</label>
+                <input type="password" placeholder="Enter your password">
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                    <input type="checkbox">
+                    <span style="color: var(--text-light); font-size: 0.9rem;">Remember me</span>
+                </label>
+                <a href="#" style="color: var(--primary-green); text-decoration: none; font-size: 0.9rem;">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-full">Login</button>
+        </form>
+
+        <div class="form-footer">
+            <p>Don't have an account? <a href="register.html">Sign up here</a></p>
+            <p style="margin-top: 1rem;">
+                <a href="get-started.html" style="color: var(--primary-green);">← Back to Get Started</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function handleLogin(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            const password = e.target.querySelector('input[type="password"]').value;
+            
+            // Demo login - check if it's investor or creator based on email
+            if (email.includes('investor') || email.includes('invest')) {
+                alert('Login successful! Redirecting to Investor Dashboard...');
+                window.location.href = 'investor.html';
+            } else if (email.includes('creator') || email.includes('create')) {
+                alert('Login successful! Redirecting to Creator Dashboard...');
+                window.location.href = 'creators.html';
+            } else {
+                // Default to investor for demo
+                alert('Login successful! Redirecting to Dashboard...');
+                window.location.href = 'investor.html';
+            }
+        }
+    </script>
+</body>
+</html>
+

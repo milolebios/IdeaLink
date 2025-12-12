@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h1>Create Your Account</h1>
+        <p id="registerType">Join IdeaLink and start your journey</p>
+        
+        <form onsubmit="handleRegister(event)">
+            <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" placeholder="your.email@example.com">
+            </div>
+
+            <div class="form-group">
+                <label>Password *</label>
+                <input type="password" placeholder="Minimum 8 characters" minlength="8">
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Password *</label>
+                <input type="password" placeholder="Re-enter your password" minlength="8">
+            </div>
+
+            <div class="form-group">
+                <label>Account Type *</label>
+                <select id="accountType">
+                    <option value="">Select account type</option>
+                    <option value="creator">Creator - I want to submit ideas</option>
+                    <option value="investor">Investor - I want to invest in ideas</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+63 9XX XXX XXXX">
+            </div>
+
+            <div style="margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: start; gap: 0.5rem; cursor: pointer;">
+                    <input type="checkbox" style="margin-top: 0.25rem;">
+                    <span style="color: var(--text-light); font-size: 0.9rem;">
+                        I agree to the <a href="#" style="color: var(--primary-green);">Terms of Service</a> and <a href="#" style="color: var(--primary-green);">Privacy Policy</a> *
+                    </span>
+                </label>
+            </div>
+
+            <button type="submit" class="btn-full">Create Account</button>
+        </form>
+
+        <div class="form-footer">
+            <p>Already have an account? <a href="login.html">Login here</a></p>
+            <p style="margin-top: 1rem;">
+                <a href="get-started.html" style="color: var(--primary-green);">← Back to Get Started</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Check URL parameter for account type
+        const urlParams = new URLSearchParams(window.location.search);
+        const type = urlParams.get('type');
+        
+        if (type === 'creator') {
+            document.getElementById('accountType').value = 'creator';
+            document.getElementById('registerType').textContent = 'Join as a Creator and bring your ideas to life';
+        } else if (type === 'investor') {
+            document.getElementById('accountType').value = 'investor';
+            document.getElementById('registerType').textContent = 'Join as an Investor and discover innovative ideas';
+        }
+
+        function handleRegister(e) {
+            e.preventDefault();
+            const accountType = document.getElementById('accountType').value;
+            const password = e.target.querySelector('input[type="password"]').value;
+            const confirmPassword = e.target.querySelectorAll('input[type="password"]')[1].value;
+            
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return;
+            }
+            
+            if (accountType === 'creator') {
+                alert('Registration successful! Redirecting to Creator Dashboard...');
+                window.location.href = 'creators.html';
+            } else if (accountType === 'investor') {
+                alert('Registration successful! Redirecting to Investor Dashboard...');
+                window.location.href = 'investor.html';
+            } else {
+                alert('Please select an account type');
+            }
+        }
+    </script>
+</body>
+</html>
+

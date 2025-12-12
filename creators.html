@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Dashboard - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html" style="color: var(--primary-green);">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <span>🔍</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-header">
+        <div class="container">
+            <h1>Creator Dashboard</h1>
+            <p>Manage your ideas and track your funding progress</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="number">3</div>
+                <div class="label">Active Ideas</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">₱13,942,500</div>
+                <div class="label">Total Raised</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">127</div>
+                <div class="label">Total Investors</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">68%</div>
+                <div class="label">Average Funding</div>
+            </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2 style="color: var(--dark-green);">My Ideas</h2>
+            <a href="submit-idea.html" class="btn-primary">Submit New Idea</a>
+        </div>
+
+        <div class="ideas-grid">
+            <div class="idea-card">
+                <h3>AI-Powered Healthcare Assistant</h3>
+                <span class="category">Technology</span>
+                <p>Revolutionary AI platform that helps doctors diagnose diseases faster and more accurately using machine learning algorithms.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱2,475,000</div>
+                        <div class="progress">Raised of ₱5,500,000 goal (45%)</div>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                    <button class="btn-invest" style="flex: 1;" onclick="window.location.href='creator-idea-dashboard.html?id=1'">View Dashboard</button>
+                    <button class="btn-secondary" style="flex: 1;">Edit Idea</button>
+                </div>
+            </div>
+
+            <div class="idea-card">
+                <h3>Eco-Friendly Packaging Solution</h3>
+                <span class="category">Sustainability</span>
+                <p>Biodegradable packaging material made from agricultural waste, reducing plastic pollution by 90%.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱4,317,500</div>
+                        <div class="progress">Raised of ₱8,250,000 goal (52%)</div>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                    <button class="btn-invest" style="flex: 1;" onclick="window.location.href='creator-idea-dashboard.html?id=1'">View Dashboard</button>
+                    <button class="btn-secondary" style="flex: 1;">Edit Idea</button>
+                </div>
+            </div>
+
+            <div class="idea-card">
+                <h3>Blockchain Payment Gateway</h3>
+                <span class="category">Finance</span>
+                <p>Secure and fast payment processing system using blockchain technology for international transactions.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱6,600,000</div>
+                        <div class="progress">Raised of ₱11,000,000 goal (60%)</div>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                    <button class="btn-invest" style="flex: 1;" onclick="window.location.href='creator-idea-dashboard.html?id=1'">View Dashboard</button>
+                    <button class="btn-secondary" style="flex: 1;">Edit Idea</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem; padding: 2rem; background: var(--bg-green); border-radius: 15px;">
+            <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Tips for Success</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Create a compelling pitch with clear value proposition</li>
+                <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Set realistic funding goals</li>
+                <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Engage with potential investors regularly</li>
+                <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Update your progress frequently</li>
+                <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Provide detailed financial projections</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Simple interactivity
+        document.querySelectorAll('.btn-invest').forEach(btn => {
+            if (btn.textContent === 'Edit Idea') {
+                btn.addEventListener('click', function() {
+                    alert('Edit functionality would open here. (This is a demo)');
+                });
+            }
+        });
+
+        document.querySelectorAll('.btn-secondary').forEach(btn => {
+            if (btn.textContent === 'View Details') {
+                btn.addEventListener('click', function() {
+                    alert('Details view would open here. (This is a demo)');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+

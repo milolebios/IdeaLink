@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container" style="padding-top: 4rem;">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h1 style="color: var(--dark-green); font-size: 2.5rem; margin-bottom: 1rem;">Get Started with IdeaLink</h1>
+            <p style="color: var(--text-light); font-size: 1.2rem;">Choose your path to begin your journey</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+            <div class="idea-card" style="text-align: center; cursor: pointer; transition: all 0.3s;" onclick="window.location.href='register.html?type=creator'">
+                <div style="font-size: 4rem; margin-bottom: 1rem;">💡</div>
+                <h3 style="color: var(--dark-green); margin-bottom: 1rem;">I'm a Creator</h3>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">I have an innovative idea and need funding to bring it to life</p>
+                <ul style="text-align: left; list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Submit and showcase your ideas</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Connect with potential investors</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Track funding progress</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Get expert guidance</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;">Start as Creator</button>
+            </div>
+
+            <div class="idea-card" style="text-align: center; cursor: pointer; transition: all 0.3s;" onclick="window.location.href='register.html?type=investor'">
+                <div style="font-size: 4rem; margin-bottom: 1rem;">💰</div>
+                <h3 style="color: var(--dark-green); margin-bottom: 1rem;">I'm an Investor</h3>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">I want to discover and invest in promising ideas</p>
+                <ul style="text-align: left; list-style: none; padding: 0; margin-bottom: 1.5rem;">
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Browse innovative ideas</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Invest in promising startups</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Track your investments</li>
+                    <li style="padding: 0.5rem 0; color: var(--text-dark);">✓ Connect with creators</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;">Start as Investor</button>
+            </div>
+        </div>
+
+        <div style="background: var(--bg-green); padding: 3rem; border-radius: 20px; text-align: center;">
+            <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Why Choose IdeaLink?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div>
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🚀</div>
+                    <h4 style="color: var(--primary-green); margin-bottom: 0.5rem;">Fast & Easy</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Get started in minutes with our simple onboarding process</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🔒</div>
+                    <h4 style="color: var(--primary-green); margin-bottom: 0.5rem;">Secure Platform</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Your data and transactions are protected with industry-leading security</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🤝</div>
+                    <h4 style="color: var(--primary-green); margin-bottom: 0.5rem;">Trusted Network</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Join thousands of creators and investors building the future</p>
+                </div>
+                <div>
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📈</div>
+                    <h4 style="color: var(--primary-green); margin-bottom: 0.5rem;">Track Progress</h4>
+                    <p style="color: var(--text-light); font-size: 0.9rem;">Monitor your ideas and investments with real-time analytics</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem; padding: 2rem;">
+            <p style="color: var(--text-light); margin-bottom: 1rem;">Already have an account?</p>
+            <a href="login.html" class="btn-secondary">Login</a>
+        </div>
+    </div>
+</body>
+</html>
+

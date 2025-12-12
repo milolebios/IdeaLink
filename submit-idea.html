@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Your Idea - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="form-container">
+        <h1>Submit Your Idea</h1>
+        <p>Share your innovative idea with potential investors</p>
+        
+        <form onsubmit="handleSubmitIdea(event)">
+            <div class="form-group">
+                <label>Idea Title *</label>
+                <input type="text" placeholder="Enter a compelling title for your idea">
+            </div>
+
+            <div class="form-group">
+                <label>Category *</label>
+                <select>
+                    <option value="">Select a category</option>
+                    <option value="tech">Technology</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="finance">Finance</option>
+                    <option value="education">Education</option>
+                    <option value="sustainability">Sustainability</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Description *</label>
+                <textarea placeholder="Describe your idea in detail. What problem does it solve? What makes it unique?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Funding Goal (₱) *</label>
+                <input type="number" min="55000" step="55000" placeholder="Minimum ₱55,000">
+            </div>
+
+            <div class="form-group">
+                <label>Timeline</label>
+                <input type="text" placeholder="e.g., 6 months, 1 year">
+            </div>
+
+            <div class="form-group">
+                <label>Your Experience</label>
+                <textarea placeholder="Tell investors about your background and relevant experience"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Contact Email *</label>
+                <input type="email" placeholder="your.email@example.com">
+            </div>
+
+            <button type="submit" class="btn-full">Submit Idea</button>
+        </form>
+
+        <div class="form-footer">
+            <a href="creators.html">← Back to Dashboard</a>
+        </div>
+    </div>
+
+    <script>
+        function handleSubmitIdea(e) {
+            e.preventDefault();
+            alert('Your idea has been submitted successfully! (This is a demo - no actual submission occurred)');
+            window.location.href = 'creators.html';
+        }
+    </script>
+</body>
+</html>
+

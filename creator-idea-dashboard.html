@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idea Dashboard - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <span>🔍</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-header">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1 id="ideaTitle">AI-Powered Healthcare Assistant</h1>
+                    <p>Detailed analytics and investor insights</p>
+                </div>
+                <a href="creators.html" class="btn-secondary">← Back to Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="stats-grid" style="margin-bottom: 2rem;">
+            <div class="stat-card">
+                <div class="number" id="amountRaised">₱2,475,000</div>
+                <div class="label">Amount Raised</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="fundingGoal">₱5,500,000</div>
+                <div class="label">Funding Goal</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="progressPercent">45%</div>
+                <div class="label">Progress</div>
+            </div>
+            <div class="stat-card">
+                <div class="number" id="investorCount">23</div>
+                <div class="label">Total Investors</div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Funding Progress</h2>
+                <div style="background: var(--bg-green); height: 30px; border-radius: 15px; margin-bottom: 1rem; position: relative; overflow: hidden;">
+                    <div id="progressBar" style="background: var(--light-green); height: 100%; width: 45%; border-radius: 15px; transition: width 0.3s;"></div>
+                </div>
+                <div style="display: flex; justify-content: space-between; color: var(--text-light);">
+                    <span>Raised: <strong style="color: var(--primary-green);">₱2,475,000</strong></span>
+                    <span>Remaining: <strong>₱3,025,000</strong></span>
+                </div>
+            </div>
+
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Quick Actions</h2>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <button class="btn-invest" style="width: 100%;">Edit Idea</button>
+                    <button class="btn-secondary" style="width: 100%;">Share Idea</button>
+                    <button class="btn-secondary" style="width: 100%;">Download Report</button>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Recent Investors</h2>
+                <div style="max-height: 300px; overflow-y: auto;">
+                    <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: var(--text-dark);">John Smith</div>
+                            <div style="font-size: 0.9rem; color: var(--text-light);">Invested ₱275,000</div>
+                        </div>
+                        <div style="color: var(--primary-green); font-weight: 600;">2 days ago</div>
+                    </div>
+                    <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: var(--text-dark);">Sarah Johnson</div>
+                            <div style="font-size: 0.9rem; color: var(--text-light);">Invested ₱192,500</div>
+                        </div>
+                        <div style="color: var(--primary-green); font-weight: 600;">5 days ago</div>
+                    </div>
+                    <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: var(--text-dark);">Michael Chen</div>
+                            <div style="font-size: 0.9rem; color: var(--text-light);">Invested ₱396,000</div>
+                        </div>
+                        <div style="color: var(--primary-green); font-weight: 600;">1 week ago</div>
+                    </div>
+                    <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: var(--text-dark);">Emily Davis</div>
+                            <div style="font-size: 0.9rem; color: var(--text-light);">Invested ₱154,000</div>
+                        </div>
+                        <div style="color: var(--primary-green); font-weight: 600;">2 weeks ago</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Investment Timeline</h2>
+                <div style="position: relative; padding-left: 2rem;">
+                    <div style="position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--light-green);"></div>
+                    <div style="position: relative; margin-bottom: 1.5rem;">
+                        <div style="position: absolute; left: -1.5rem; top: 0; width: 12px; height: 12px; background: var(--primary-green); border-radius: 50%; border: 2px solid var(--white);"></div>
+                        <div style="font-weight: 600; color: var(--text-dark);">Idea Published</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">2 months ago</div>
+                    </div>
+                    <div style="position: relative; margin-bottom: 1.5rem;">
+                        <div style="position: absolute; left: -1.5rem; top: 0; width: 12px; height: 12px; background: var(--primary-green); border-radius: 50%; border: 2px solid var(--white);"></div>
+                        <div style="font-weight: 600; color: var(--text-dark);">First Investment</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">1.5 months ago - ₱550,000</div>
+                    </div>
+                    <div style="position: relative; margin-bottom: 1.5rem;">
+                        <div style="position: absolute; left: -1.5rem; top: 0; width: 12px; height: 12px; background: var(--primary-green); border-radius: 50%; border: 2px solid var(--white);"></div>
+                        <div style="font-weight: 600; color: var(--text-dark);">Milestone: ₱1.375M</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">1 month ago</div>
+                    </div>
+                    <div style="position: relative;">
+                        <div style="position: absolute; left: -1.5rem; top: 0; width: 12px; height: 12px; background: var(--light-green); border-radius: 50%; border: 2px solid var(--white);"></div>
+                        <div style="font-weight: 600; color: var(--text-dark);">Current Status</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">₱2,475,000 raised</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="idea-card">
+            <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Idea Details</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <div>
+                    <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Category</div>
+                    <div style="font-weight: 600; color: var(--text-dark);">
+                        <span class="category">Technology</span>
+                    </div>
+                </div>
+                <div>
+                    <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Status</div>
+                    <div style="font-weight: 600; color: var(--primary-green);">Active</div>
+                </div>
+                <div>
+                    <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Days Active</div>
+                    <div style="font-weight: 600; color: var(--text-dark);">60 days</div>
+                </div>
+                <div>
+                    <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Average Investment</div>
+                    <div style="font-weight: 600; color: var(--text-dark);">₱107,580</div>
+                </div>
+            </div>
+            <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
+                <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Description</div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Revolutionary AI platform that helps doctors diagnose diseases faster and more accurately using machine learning algorithms. This solution addresses the critical need for faster and more accurate medical diagnoses, potentially saving lives and reducing healthcare costs.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Get idea ID from URL and load data
+        const urlParams = new URLSearchParams(window.location.search);
+        const ideaId = urlParams.get('id') || '1';
+        
+        // Demo data based on idea ID
+        const ideas = {
+            '1': {
+                title: 'AI-Powered Healthcare Assistant',
+                raised: 2475000,
+                goal: 5500000,
+                investors: 23,
+                category: 'Technology'
+            },
+            '2': {
+                title: 'Eco-Friendly Packaging Solution',
+                raised: 4317500,
+                goal: 8250000,
+                investors: 42,
+                category: 'Sustainability'
+            },
+            '3': {
+                title: 'Blockchain Payment Gateway',
+                raised: 6600000,
+                goal: 11000000,
+                investors: 58,
+                category: 'Finance'
+            }
+        };
+
+        const idea = ideas[ideaId] || ideas['1'];
+        const progress = Math.round((idea.raised / idea.goal) * 100);
+
+        document.getElementById('ideaTitle').textContent = idea.title;
+        document.getElementById('amountRaised').textContent = `₱${idea.raised.toLocaleString()}`;
+        document.getElementById('fundingGoal').textContent = `₱${idea.goal.toLocaleString()}`;
+        document.getElementById('progressPercent').textContent = `${progress}%`;
+        document.getElementById('investorCount').textContent = idea.investors;
+        document.getElementById('progressBar').style.width = `${progress}%`;
+    </script>
+</body>
+</html>
+

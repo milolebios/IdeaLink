@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+                <span>🔍</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-header">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>My Investment Portfolio</h1>
+                    <p>Track all your investments and returns</p>
+                </div>
+                <a href="investor.html" class="btn-secondary">← Browse Ideas</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="stats-grid" style="margin-bottom: 2rem;">
+            <div class="stat-card">
+                <div class="number">₱2,612,500</div>
+                <div class="label">Total Invested</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">5</div>
+                <div class="label">Active Investments</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">₱2,876,500</div>
+                <div class="label">Current Value</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">+10.1%</div>
+                <div class="label">Total Return</div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Portfolio Performance</h2>
+                <div style="background: var(--bg-green); padding: 2rem; border-radius: 15px; text-align: center;">
+                    <div style="font-size: 3rem; color: var(--primary-green); font-weight: bold; margin-bottom: 0.5rem;">+10.1%</div>
+                    <div style="color: var(--text-light);">Overall Return on Investment</div>
+                    <div style="margin-top: 1.5rem; display: flex; justify-content: space-around;">
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-dark);">₱264,000</div>
+                            <div style="color: var(--text-light); font-size: 0.9rem;">Profit</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-dark);">5</div>
+                            <div style="color: var(--text-light); font-size: 0.9rem;">Investments</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="idea-card">
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Quick Stats</h2>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div>
+                        <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.25rem;">Best Performer</div>
+                        <div style="font-weight: 600; color: var(--primary-green);">Blockchain Gateway</div>
+                        <div style="font-size: 0.85rem; color: var(--text-light);">+18.5% return</div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.25rem;">Latest Investment</div>
+                        <div style="font-weight: 600; color: var(--text-dark);">Healthcare AI</div>
+                        <div style="font-size: 0.85rem; color: var(--text-light);">2 days ago</div>
+                    </div>
+                    <div>
+                        <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.25rem;">Avg. Investment</div>
+                        <div style="font-weight: 600; color: var(--text-dark);">₱522,500</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="color: var(--dark-green); margin-bottom: 1.5rem;">My Investments</h2>
+        <div class="ideas-grid">
+            <div class="idea-card">
+                <h3>AI-Powered Healthcare Assistant</h3>
+                <span class="category">Technology</span>
+                <div style="margin: 1rem 0;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Your Investment:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">₱275,000</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Current Value:</span>
+                        <span style="font-weight: 600; color: var(--text-dark);">₱288,750</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span style="color: var(--text-light);">Return:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">+5.0%</span>
+                    </div>
+                </div>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱2,475,000</div>
+                        <div class="progress">Raised of ₱5,500,000 goal (45%)</div>
+                    </div>
+                </div>
+                <button class="btn-invest" style="width: 100%; margin-top: 1rem;" onclick="window.location.href='investor-investment-dashboard.html?id=1'">View Details</button>
+            </div>
+
+            <div class="idea-card">
+                <h3>Blockchain Payment Gateway</h3>
+                <span class="category">Finance</span>
+                <div style="margin: 1rem 0;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Your Investment:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">₱660,000</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Current Value:</span>
+                        <span style="font-weight: 600; color: var(--text-dark);">₱782,100</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span style="color: var(--text-light);">Return:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">+18.5%</span>
+                    </div>
+                </div>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱6,600,000</div>
+                        <div class="progress">Raised of ₱11,000,000 goal (60%)</div>
+                    </div>
+                </div>
+                <button class="btn-invest" style="width: 100%; margin-top: 1rem;" onclick="window.location.href='investor-investment-dashboard.html?id=2'">View Details</button>
+            </div>
+
+            <div class="idea-card">
+                <h3>Eco-Friendly Packaging Solution</h3>
+                <span class="category">Sustainability</span>
+                <div style="margin: 1rem 0;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Your Investment:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">₱467,500</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Current Value:</span>
+                        <span style="font-weight: 600; color: var(--text-dark);">₱490,875</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span style="color: var(--text-light);">Return:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">+5.0%</span>
+                    </div>
+                </div>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱4,317,500</div>
+                        <div class="progress">Raised of ₱8,250,000 goal (52%)</div>
+                    </div>
+                </div>
+                <button class="btn-invest" style="width: 100%; margin-top: 1rem;" onclick="window.location.href='investor-investment-dashboard.html?id=3'">View Details</button>
+            </div>
+
+            <div class="idea-card">
+                <h3>Virtual Reality Learning Platform</h3>
+                <span class="category">Education</span>
+                <div style="margin: 1rem 0;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Your Investment:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">₱825,000</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Current Value:</span>
+                        <span style="font-weight: 600; color: var(--text-dark);">₱849,750</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span style="color: var(--text-light);">Return:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">+3.0%</span>
+                    </div>
+                </div>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱1,760,000</div>
+                        <div class="progress">Raised of ₱4,400,000 goal (40%)</div>
+                    </div>
+                </div>
+                <button class="btn-invest" style="width: 100%; margin-top: 1rem;" onclick="window.location.href='investor-investment-dashboard.html?id=4'">View Details</button>
+            </div>
+
+            <div class="idea-card">
+                <h3>Smart Home Automation System</h3>
+                <span class="category">Technology</span>
+                <div style="margin: 1rem 0;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Your Investment:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">₱385,000</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <span style="color: var(--text-light);">Current Value:</span>
+                        <span style="font-weight: 600; color: var(--text-dark);">₱410,025</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span style="color: var(--text-light);">Return:</span>
+                        <span style="font-weight: 600; color: var(--primary-green);">+6.5%</span>
+                    </div>
+                </div>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱8,580,000</div>
+                        <div class="progress">Raised of ₱9,900,000 goal (87%)</div>
+                    </div>
+                </div>
+                <button class="btn-invest" style="width: 100%; margin-top: 1rem;" onclick="window.location.href='investor-investment-dashboard.html?id=5'">View Details</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

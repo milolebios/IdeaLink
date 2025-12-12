@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investor Dashboard - IdeaLink</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <span>IdeaLink</span>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="investor.html" style="color: var(--primary-green);">Investor</a>
+            <a href="creators.html">Creators</a>
+            <a href="login.html">Login</a>
+        </nav>
+        <div class="header-actions">
+            <div class="search-bar">
+                <input type="text" placeholder="Search Ideas">
+                <span>🔍</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard-header">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>Investor Dashboard</h1>
+                    <p>Discover innovative ideas and invest in the future</p>
+                </div>
+                <a href="investor-portfolio-dashboard.html" class="btn-secondary">My Portfolio</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-section">
+            <input type="text" placeholder="Search for ideas, creators, or industries..." id="searchInput">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All Ideas</button>
+                <button class="filter-tab" data-filter="tech">Technology</button>
+                <button class="filter-tab" data-filter="healthcare">Healthcare</button>
+                <button class="filter-tab" data-filter="finance">Finance</button>
+                <button class="filter-tab" data-filter="education">Education</button>
+                <button class="filter-tab" data-filter="sustainability">Sustainability</button>
+            </div>
+        </div>
+
+        <div class="ideas-grid" id="ideasGrid">
+            <div class="idea-card" data-category="tech">
+                <h3>AI-Powered Healthcare Assistant</h3>
+                <span class="category">Technology</span>
+                <p>Revolutionary AI platform that helps doctors diagnose diseases faster and more accurately using machine learning algorithms.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱2,475,000</div>
+                        <div class="progress">Raised of ₱5,500,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('AI-Powered Healthcare Assistant')">Invest Now</button>
+                <button class="btn-secondary" style="width: 100%; margin-top: 0.5rem;" onclick="window.location.href='investor-portfolio-dashboard.html'">View My Portfolio</button>
+            </div>
+
+            <div class="idea-card" data-category="sustainability">
+                <h3>Eco-Friendly Packaging Solution</h3>
+                <span class="category">Sustainability</span>
+                <p>Biodegradable packaging material made from agricultural waste, reducing plastic pollution by 90%.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱4,317,500</div>
+                        <div class="progress">Raised of ₱8,250,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('Eco-Friendly Packaging Solution')">Invest Now</button>
+            </div>
+
+            <div class="idea-card" data-category="finance">
+                <h3>Blockchain Payment Gateway</h3>
+                <span class="category">Finance</span>
+                <p>Secure and fast payment processing system using blockchain technology for international transactions.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱6,600,000</div>
+                        <div class="progress">Raised of ₱11,000,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('Blockchain Payment Gateway')">Invest Now</button>
+            </div>
+
+            <div class="idea-card" data-category="education">
+                <h3>Virtual Reality Learning Platform</h3>
+                <span class="category">Education</span>
+                <p>Immersive VR educational experiences that make learning interactive and engaging for students of all ages.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱1,760,000</div>
+                        <div class="progress">Raised of ₱4,400,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('Virtual Reality Learning Platform')">Invest Now</button>
+            </div>
+
+            <div class="idea-card" data-category="healthcare">
+                <h3>Telemedicine Mobile App</h3>
+                <span class="category">Healthcare</span>
+                <p>Connect patients with doctors instantly through video consultations, prescription management, and health tracking.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱5,225,000</div>
+                        <div class="progress">Raised of ₱6,600,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('Telemedicine Mobile App')">Invest Now</button>
+            </div>
+
+            <div class="idea-card" data-category="tech">
+                <h3>Smart Home Automation System</h3>
+                <span class="category">Technology</span>
+                <p>AI-driven home automation that learns your habits and optimizes energy usage while enhancing security.</p>
+                <div class="idea-meta">
+                    <div>
+                        <div class="amount">₱8,580,000</div>
+                        <div class="progress">Raised of ₱9,900,000 goal</div>
+                    </div>
+                </div>
+                <button class="btn-invest" onclick="openInvestModal('Smart Home Automation System')">Invest Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Investment Modal -->
+    <div id="investModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 2000; align-items: center; justify-content: center;">
+        <div class="form-container" style="position: relative; max-width: 500px;">
+            <span onclick="closeInvestModal()" style="position: absolute; top: 1rem; right: 1rem; font-size: 2rem; cursor: pointer; color: var(--text-light);">&times;</span>
+            <h2 id="modalTitle">Invest in Idea</h2>
+            <form onsubmit="handleInvestment(event)">
+                <div class="form-group">
+                    <label>Investment Amount (₱)</label>
+                    <input type="number" min="5500" step="5500" placeholder="Minimum ₱5,500">
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <select>
+                        <option value="">Select payment method</option>
+                        <option value="credit">Credit Card</option>
+                        <option value="debit">Debit Card</option>
+                        <option value="bank">Bank Transfer</option>
+                        <option value="crypto">Cryptocurrency</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="MM/YY" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label>CVV</label>
+                        <input type="text" placeholder="123" maxlength="3">
+                    </div>
+                </div>
+                <button type="submit" class="btn-full">Complete Investment</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Filter functionality
+        document.querySelectorAll('.filter-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                const cards = document.querySelectorAll('.idea-card');
+                
+                cards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const cards = document.querySelectorAll('.idea-card');
+            
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                if (text.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Investment modal
+        function openInvestModal(ideaName) {
+            document.getElementById('modalTitle').textContent = `Invest in ${ideaName}`;
+            document.getElementById('investModal').style.display = 'flex';
+        }
+
+        function closeInvestModal() {
+            document.getElementById('investModal').style.display = 'none';
+        }
+
+        function handleInvestment(e) {
+            e.preventDefault();
+            alert('Investment submitted successfully! (This is a demo - no actual transaction occurred)');
+            closeInvestModal();
+            // Optionally redirect to portfolio
+            setTimeout(() => {
+                if (confirm('Would you like to view your portfolio?')) {
+                    window.location.href = 'investor-portfolio-dashboard.html';
+                }
+            }, 500);
+        }
+
+        // Close modal on outside click
+        document.getElementById('investModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeInvestModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
