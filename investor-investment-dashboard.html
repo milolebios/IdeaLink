@@ -14,6 +14,7 @@
         </a>
         <nav>
             <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="investor.html">Investor</a>
             <a href="creators.html">Creators</a>
             <a href="login.html">Login</a>
@@ -88,7 +89,23 @@
             </div>
 
             <div class="idea-card">
-                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Quick Info</h2>
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Return Information & Connection</h2>
+                <div style="background: var(--bg-green); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+                    <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Return Model</div>
+                    <div style="font-weight: 600; color: var(--primary-green); margin-bottom: 1rem;">Equity + Revenue Share (5%)</div>
+                    <div style="color: var(--text-dark); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1rem;">
+                        You own equity in the company and receive 5% of monthly revenue until you've received 2x your investment (₱550,000 total).
+                    </div>
+                    <div style="padding-top: 1rem; border-top: 1px solid rgba(45, 134, 89, 0.2);">
+                        <div style="color: var(--text-dark); font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem;">How Platform Connects:</div>
+                        <ul style="color: var(--text-dark); font-size: 0.85rem; line-height: 1.6; padding-left: 1.5rem; margin: 0;">
+                            <li>Platform automatically calculates your equity: (₱275,000 ÷ ₱5,500,000) × 100 = 5%</li>
+                            <li>Monthly revenue is tracked and 5% is automatically distributed to your account</li>
+                            <li>All transactions are recorded and visible in your investment history</li>
+                        </ul>
+                    </div>
+                </div>
+                <h3 style="color: var(--dark-green); margin-bottom: 1rem; margin-top: 1.5rem;">Quick Info</h3>
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
                     <div>
                         <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.25rem;">Idea Status</div>
@@ -114,36 +131,56 @@
 
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
             <div class="idea-card">
-                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Investment History</h2>
+                <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Transaction History</h2>
+                <div style="background: var(--bg-green); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+                    <div style="color: var(--text-dark); font-size: 0.85rem; line-height: 1.6;">
+                        <strong>Platform Process:</strong> All transactions are automatically tracked and processed by IdeaLink. Your investment was held in escrow until funding milestones were reached, then released to the creator in stages.
+                    </div>
+                </div>
                 <div style="max-height: 300px; overflow-y: auto;">
                     <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-                            <div style="font-weight: 600; color: var(--text-dark);">Initial Investment</div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Initial Investment</div>
+                                <div style="font-size: 0.8rem; color: var(--text-light);">Equity: 5% allocated</div>
+                            </div>
                             <div style="color: var(--primary-green); font-weight: 600;">₱275,000</div>
                         </div>
-                        <div style="font-size: 0.9rem; color: var(--text-light);">45 days ago</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">45 days ago • Platform processed</div>
                     </div>
                     <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-                            <div style="font-weight: 600; color: var(--text-dark);">Value Update</div>
-                            <div style="color: var(--primary-green); font-weight: 600;">₱280,500</div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Revenue Share Payment</div>
+                                <div style="font-size: 0.8rem; color: var(--text-light);">5% of ₱550,000 revenue</div>
+                            </div>
+                            <div style="color: var(--primary-green); font-weight: 600;">+₱27,500</div>
                         </div>
-                        <div style="font-size: 0.9rem; color: var(--text-light);">30 days ago</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">30 days ago • Auto-distributed</div>
                     </div>
                     <div style="padding: 1rem; border-bottom: 1px solid #e5e7eb;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-                            <div style="font-weight: 600; color: var(--text-dark);">Value Update</div>
-                            <div style="color: var(--primary-green); font-weight: 600;">₱286,000</div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Revenue Share Payment</div>
+                                <div style="font-size: 0.8rem; color: var(--text-light);">5% of ₱572,000 revenue</div>
+                            </div>
+                            <div style="color: var(--primary-green); font-weight: 600;">+₱28,600</div>
                         </div>
-                        <div style="font-size: 0.9rem; color: var(--text-light);">15 days ago</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">15 days ago • Auto-distributed</div>
                     </div>
                     <div style="padding: 1rem;">
                         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-                            <div style="font-weight: 600; color: var(--text-dark);">Current Value</div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Current Equity Value</div>
+                                <div style="font-size: 0.8rem; color: var(--text-light);">5% of updated valuation</div>
+                            </div>
                             <div style="color: var(--primary-green); font-weight: 600;">₱288,750</div>
                         </div>
-                        <div style="font-size: 0.9rem; color: var(--text-light);">Today</div>
+                        <div style="font-size: 0.9rem; color: var(--text-light);">Today • Real-time tracking</div>
                     </div>
+                </div>
+                <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e5e7eb;">
+                    <a href="how-platform-connects.html" style="color: var(--primary-green); font-size: 0.9rem; text-decoration: none;">Learn more about transaction process →</a>
                 </div>
             </div>
 
@@ -175,15 +212,39 @@
             </div>
         </div>
 
-        <div class="idea-card">
-            <h2 style="color: var(--dark-green); margin-bottom: 1rem;">Idea Overview</h2>
-            <div style="margin-bottom: 1.5rem;">
-                <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Description</div>
-                <p style="color: var(--text-dark); line-height: 1.6;">
-                    Revolutionary AI platform that helps doctors diagnose diseases faster and more accurately using machine learning algorithms. This solution addresses the critical need for faster and more accurate medical diagnoses, potentially saving lives and reducing healthcare costs.
-                </p>
+        <div class="idea-card" style="margin-bottom: 2rem;">
+            <h2 style="color: var(--dark-green); margin-bottom: 1.5rem;">Profit Distribution Process</h2>
+            <div style="background: var(--bg-green); padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
+                    <div>
+                        <div style="font-weight: 600; color: var(--text-dark); margin-bottom: 0.25rem;">Revenue Tracking</div>
+                        <div style="color: var(--text-light); font-size: 0.9rem;">Platform automatically tracks company revenue from monthly financial reports</div>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: start; gap: 1rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
+                    <div>
+                        <div style="font-weight: 600; color: var(--text-dark); margin-bottom: 0.25rem;">Automatic Calculation</div>
+                        <div style="color: var(--text-light); font-size: 0.9rem;">Platform calculates: Monthly Revenue × 5% = Your Payment</div>
+                    </div>
+                </div>
+                <div style="display: flex; align-items: start; gap: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">3</div>
+                    <div>
+                        <div style="font-weight: 600; color: var(--text-dark); margin-bottom: 0.25rem;">Payment Distribution</div>
+                        <div style="color: var(--text-light); font-size: 0.9rem;">Funds are automatically deposited to your IdeaLink account within 3-5 business days</div>
+                    </div>
+                </div>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
+            <a href="how-platform-connects.html" class="btn-secondary" style="width: 100%; text-align: center;">View Complete Connection Process</a>
+        </div>
+
+        <div class="idea-card">
+            <h2 style="color: var(--dark-green); margin-bottom: 1.5rem;">Idea Overview</h2>
+            
+            <!-- Basic Info -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e5e7eb;">
                 <div>
                     <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Total Funding</div>
                     <div style="font-weight: 600; color: var(--text-dark); font-size: 1.2rem;">₱2,475,000 / ₱5,500,000</div>
@@ -196,6 +257,90 @@
                     <div style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Days Remaining</div>
                     <div style="font-weight: 600; color: var(--text-dark); font-size: 1.2rem;">30 days</div>
                 </div>
+            </div>
+
+            <!-- Description -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <h3 style="color: var(--dark-green); margin-bottom: 1rem; font-size: 1.2rem;">Description</h3>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Revolutionary AI platform that helps doctors diagnose diseases faster and more accurately using machine learning algorithms. This solution addresses the critical need for faster and more accurate medical diagnoses, potentially saving lives and reducing healthcare costs.
+                </p>
+            </div>
+
+            <!-- Step 1: Problem -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">1</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Problem Statement</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Medical professionals face significant challenges in diagnosing complex diseases quickly and accurately. Current diagnostic processes can take days or weeks, leading to delayed treatment and potentially worse patient outcomes. Patients in rural areas and developing countries often lack access to experienced specialists, resulting in misdiagnosis rates as high as 20-30% for certain conditions.
+                </p>
+            </div>
+
+            <!-- Step 2: Solution -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">2</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Our Solution</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Our AI-powered healthcare assistant uses advanced machine learning algorithms trained on millions of medical cases to provide instant, accurate diagnostic suggestions. Unlike existing solutions, our platform integrates seamlessly with existing hospital systems, requires no additional hardware, and provides explanations for its recommendations, building trust with medical professionals. The system continuously learns and improves from new data, ensuring accuracy rates above 95%.
+                </p>
+            </div>
+
+            <!-- Step 3: Target Market -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">3</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Target Market</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Our primary target customers are hospitals, clinics, and healthcare facilities worldwide. The global healthcare AI market is projected to reach $102 billion by 2028, with diagnostic AI representing a significant portion. We're initially targeting mid-sized hospitals (100-500 beds) in developing countries and rural areas in developed nations, where specialist access is limited. Market research shows 15,000+ potential facilities in our initial target regions, representing a $2.3 billion addressable market.
+                </p>
+            </div>
+
+            <!-- Step 4: Business Model -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">4</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Business Model</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    We operate on a Software-as-a-Service (SaaS) subscription model with tiered pricing based on facility size and usage. Revenue streams include: (1) Monthly subscriptions ranging from ₱55,000 to ₱275,000 per facility, (2) Per-diagnosis fees for high-volume users, and (3) Premium features including advanced analytics and custom integrations. Our pricing strategy is competitive, offering 30-40% cost savings compared to hiring additional specialists, making it attractive to cost-conscious healthcare facilities.
+                </p>
+            </div>
+
+            <!-- Step 5: Funding Usage -->
+            <div style="margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #e5e7eb;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">5</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Funding Usage</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6; margin-bottom: 1rem;">
+                    The ₱5,500,000 funding will be allocated as follows:
+                </p>
+                <ul style="color: var(--text-dark); line-height: 1.8; padding-left: 1.5rem;">
+                    <li><strong>Product Development (40% - ₱2,200,000):</strong> AI model refinement, platform development, and testing</li>
+                    <li><strong>Marketing & Sales (25% - ₱1,375,000):</strong> Digital marketing, sales team, and customer acquisition</li>
+                    <li><strong>Operations (20% - ₱1,100,000):</strong> Infrastructure, cloud services, and operational expenses</li>
+                    <li><strong>Team Expansion (10% - ₱550,000):</strong> Hiring additional developers and medical advisors</li>
+                    <li><strong>Legal & Compliance (5% - ₱275,000):</strong> Regulatory approvals, legal fees, and compliance</li>
+                </ul>
+                <p style="color: var(--text-light); font-size: 0.9rem; margin-top: 1rem; font-style: italic;">
+                    Timeline: 6 months to MVP launch, 12 months to first paying customers
+                </p>
+            </div>
+
+            <!-- Step 6: Team & Experience -->
+            <div style="margin-bottom: 2rem;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+                    <div style="width: 30px; height: 30px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem; flex-shrink: 0;">6</div>
+                    <h3 style="color: var(--dark-green); margin: 0; font-size: 1.2rem;">Team & Experience</h3>
+                </div>
+                <p style="color: var(--text-dark); line-height: 1.6;">
+                    Our team combines deep expertise in AI/ML and healthcare. The founder has 8 years of experience developing healthcare technology solutions, including leading the development of a telemedicine platform that served 50,000+ patients. The CTO holds a PhD in Machine Learning and has published 20+ papers on medical AI. They're supported by an advisory board of three practicing physicians and two healthcare administrators. Together, they bring the technical expertise, domain knowledge, and industry connections needed to successfully execute this vision.
+                </p>
             </div>
         </div>
     </div>

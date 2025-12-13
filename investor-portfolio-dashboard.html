@@ -14,6 +14,7 @@
         </a>
         <nav>
             <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="investor.html">Investor</a>
             <a href="creators.html">Creators</a>
             <a href="login.html">Login</a>
@@ -38,7 +39,10 @@
                     <h1>My Investment Portfolio</h1>
                     <p>Track all your investments and returns</p>
                 </div>
-                <a href="investor.html" class="btn-secondary">← Browse Ideas</a>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="how-investors-profit.html" class="btn-secondary">How Returns Work</a>
+                    <a href="investor.html" class="btn-secondary">← Browse Ideas</a>
+                </div>
             </div>
         </div>
     </div>
@@ -72,13 +76,25 @@
                     <div style="margin-top: 1.5rem; display: flex; justify-content: space-around;">
                         <div>
                             <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-dark);">₱264,000</div>
-                            <div style="color: var(--text-light); font-size: 0.9rem;">Profit</div>
+                            <div style="color: var(--text-light); font-size: 0.9rem;">Total Profit</div>
                         </div>
                         <div>
                             <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-dark);">5</div>
-                            <div style="color: var(--text-light); font-size: 0.9rem;">Investments</div>
+                            <div style="color: var(--text-light); font-size: 0.9rem;">Active Investments</div>
                         </div>
                     </div>
+                </div>
+                <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #e5e7eb;">
+                    <div style="color: var(--text-dark); font-size: 0.9rem; margin-bottom: 0.75rem;">
+                        <strong>How Platform Tracks Returns:</strong>
+                    </div>
+                    <ul style="color: var(--text-light); font-size: 0.85rem; line-height: 1.6; padding-left: 1.5rem; margin: 0;">
+                        <li>Real-time equity value updates</li>
+                        <li>Automatic revenue/profit share calculations</li>
+                        <li>Monthly distribution tracking</li>
+                        <li>Transparent transaction history</li>
+                    </ul>
+                    <a href="how-platform-connects.html" style="color: var(--primary-green); font-size: 0.9rem; text-decoration: none; display: inline-block; margin-top: 0.75rem;">Learn more →</a>
                 </div>
             </div>
 
@@ -103,7 +119,10 @@
             </div>
         </div>
 
-        <h2 style="color: var(--dark-green); margin-bottom: 1.5rem;">My Investments</h2>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+            <h2 style="color: var(--dark-green); margin: 0;">My Investments</h2>
+            <a href="how-platform-connects.html" class="btn-secondary" style="font-size: 0.9rem; padding: 0.5rem 1rem;">How Transactions Work</a>
+        </div>
         <div class="ideas-grid">
             <div class="idea-card">
                 <h3>AI-Powered Healthcare Assistant</h3>
@@ -238,4 +257,5 @@
     </div>
 </body>
 </html>
+
 

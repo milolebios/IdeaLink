@@ -14,6 +14,7 @@
         </a>
         <nav>
             <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="investor.html">Investor</a>
             <a href="creators.html">Creators</a>
             <a href="login.html">Login</a>
@@ -27,59 +28,237 @@
         </div>
     </header>
 
-    <div class="form-container">
-        <h1>Submit Your Idea</h1>
-        <p>Share your innovative idea with potential investors</p>
-        
-        <form onsubmit="handleSubmitIdea(event)">
-            <div class="form-group">
-                <label>Idea Title *</label>
-                <input type="text" placeholder="Enter a compelling title for your idea">
+    <div class="container" style="max-width: 900px; padding-top: 2rem;">
+        <div class="idea-card" style="padding: 2rem; margin-bottom: 2rem;">
+            <h1 style="color: var(--dark-green); margin-bottom: 0.5rem;">Submit Your Idea</h1>
+            <p style="color: var(--text-light); margin-bottom: 2rem;">Follow the steps below to create a compelling pitch that attracts investors</p>
+            
+            <div style="background: var(--bg-green); padding: 1.5rem; border-radius: 10px; margin-bottom: 2rem; border-left: 4px solid var(--primary-green);">
+                <p style="color: var(--text-dark); margin-bottom: 0.5rem; font-weight: 600;">📋 Posting Fee Required</p>
+                <p style="color: var(--text-light); font-size: 0.9rem; margin: 0;">
+                    A posting fee is required to publish your idea on IdeaLink. This helps us maintain platform quality and support our organizational structure for efficient management.
+                </p>
+            </div>
+            
+            <form onsubmit="handleSubmitIdea(event)" id="ideaForm">
+                <!-- Step 7: Title & Description (moved to top for better UX) -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">7</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Create a Compelling Title & Description</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Idea Title *</label>
+                        <input type="text" name="title" placeholder="Enter a clear, descriptive title (e.g., AI-Powered Healthcare Assistant)" required>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">Use a clear, descriptive title that captures attention</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category *</label>
+                        <select name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="tech">Technology</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="finance">Finance</option>
+                            <option value="education">Education</option>
+                            <option value="sustainability">Sustainability</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Description *</label>
+                        <textarea name="description" placeholder="Write a detailed description (at least 200-300 words). Include key features, use bullet points, and relevant keywords." rows="6" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">Write a detailed description (at least 200-300 words). Use bullet points for key features.</small>
+                    </div>
+                </div>
+
+                <!-- Step 1: Define Your Problem -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Define Your Problem</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>What specific problem does your idea solve? *</label>
+                        <textarea name="problem" placeholder="Clearly identify the problem your idea solves. Who experiences this problem? How significant is this problem?" rows="4" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">What specific problem does your idea solve? Who experiences this problem? How significant is this problem?</small>
+                    </div>
+                </div>
+
+                <!-- Step 2: Present Your Solution -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Present Your Solution</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>What is your solution? *</label>
+                        <textarea name="solution" placeholder="Explain how your idea solves the problem. What makes it unique or better than existing solutions? How does it work?" rows="4" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">What is your solution? What makes it unique? How does it work?</small>
+                    </div>
+                </div>
+
+                <!-- Step 3: Identify Your Target Market -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">3</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Identify Your Target Market</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Who are your target customers? *</label>
+                        <textarea name="targetMarket" placeholder="Clearly define who your customers are. What is the size of your target market? What research supports market demand?" rows="4" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">Who are your target customers? What is the size of your target market? What research supports market demand?</small>
+                    </div>
+                </div>
+
+                <!-- Step 4: Explain Your Business Model -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">4</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Explain Your Business Model</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>How will you make money? *</label>
+                        <textarea name="businessModel" placeholder="Show how your idea will generate revenue. What are your revenue streams? What is your pricing strategy?" rows="4" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">How will you make money? What are your revenue streams? What is your pricing strategy?</small>
+                    </div>
+                </div>
+
+                <!-- Step 5: Set Clear Funding Goals -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">5</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Set Clear Funding Goals</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Funding Goal (₱) *</label>
+                        <input type="number" name="fundingGoal" min="55000" step="55000" placeholder="Minimum ₱55,000" required>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">How much funding do you need?</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>What will the funds be used for? *</label>
+                        <textarea name="fundUsage" placeholder="Specify exactly how you'll use the funds (e.g., development costs, marketing, operations, team expenses)" rows="3" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">What will the funds be used for? What are your financial projections?</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Timeline</label>
+                        <input type="text" name="timeline" placeholder="e.g., 6 months, 1 year">
+                        <small style="color: var(--text-light); font-size: 0.85rem;">Estimated timeline for your project</small>
+                    </div>
+                </div>
+
+                <!-- Step 6: Showcase Your Team & Experience -->
+                <div style="margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--bg-green);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">6</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Showcase Your Team & Experience</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Your Experience & Background *</label>
+                        <textarea name="experience" placeholder="Highlight your background, skills, and why you're the right person to execute this idea. What is your relevant experience? What skills do you bring? Do you have a team?" rows="4" required></textarea>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">What is your relevant experience? What skills do you bring? Do you have a team? What are their qualifications?</small>
+                    </div>
+                </div>
+
+                <!-- Step 8: Review and Submit -->
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-green); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">8</div>
+                        <h3 style="color: var(--dark-green); margin: 0; font-size: 1.3rem;">Review and Submit</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Contact Email *</label>
+                        <input type="email" name="contactEmail" placeholder="your.email@example.com" required>
+                        <small style="color: var(--text-light); font-size: 0.85rem;">Verify your contact information is correct</small>
+                    </div>
+
+                    <div style="background: #fff3cd; padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem; border-left: 4px solid #ffc107;">
+                        <p style="color: var(--text-dark); font-size: 0.9rem; margin: 0;">
+                            <strong>Legal & Environmental Compliance:</strong> By submitting your idea, you agree to our Terms of Service and confirm that your idea promotes environmentally responsible practices where applicable.
+                        </p>
+                    </div>
+
+                    <div style="background: var(--bg-green); padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                        <p style="color: var(--text-dark); font-size: 0.9rem; margin: 0;">
+                            <strong>Before submitting:</strong> Proofread for spelling and grammar errors. Ensure all required fields are filled. Pay the posting fee to publish your idea.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="btn-full">Submit Idea</button>
+                </div>
+            </form>
+
+            <!-- Platform's Role Section -->
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid var(--bg-green);">
+                <h2 style="color: var(--dark-green); margin-bottom: 1.5rem; font-size: 1.5rem;">What Happens After You Submit?</h2>
+                <div style="background: var(--bg-green); padding: 2rem; border-radius: 15px;">
+                    <h3 style="color: var(--dark-green); margin-bottom: 1rem; font-size: 1.2rem;">Platform's Role in Processing Your Idea</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                        <div style="background: var(--white); padding: 1.5rem; border-radius: 10px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">✓</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 0.5rem; font-size: 1rem;">Validates Information</h4>
+                            <p style="color: var(--text-light); font-size: 0.85rem; line-height: 1.6; margin: 0;">
+                                IdeaLink validates your idea information and ensures all required fields are complete and accurate.
+                            </p>
+                        </div>
+                        <div style="background: var(--white); padding: 1.5rem; border-radius: 10px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📢</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 0.5rem; font-size: 1rem;">Publishes to Marketplace</h4>
+                            <p style="color: var(--text-light); font-size: 0.85rem; line-height: 1.6; margin: 0;">
+                                Your idea is published to the investor marketplace, making it visible to all registered investors on the platform.
+                            </p>
+                        </div>
+                        <div style="background: var(--white); padding: 1.5rem; border-radius: 10px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">📊</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 0.5rem; font-size: 1rem;">Creates Investment Profile</h4>
+                            <p style="color: var(--text-light); font-size: 0.85rem; line-height: 1.6; margin: 0;">
+                                A unique investment profile is created for tracking funding progress, investor activity, and returns.
+                            </p>
+                        </div>
+                        <div style="background: var(--white); padding: 1.5rem; border-radius: 10px;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">🔒</div>
+                            <h4 style="color: var(--primary-green); margin-bottom: 0.5rem; font-size: 1rem;">Sets Up Escrow Account</h4>
+                            <p style="color: var(--text-light); font-size: 0.85rem; line-height: 1.6; margin: 0;">
+                                A secure escrow account is set up to hold investor funds until funding milestones are reached.
+                            </p>
+                        </div>
+                    </div>
+                    <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(45, 134, 89, 0.2);">
+                        <p style="color: var(--text-dark); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1rem;">
+                            <strong>After Submission:</strong> Once your idea is submitted and the posting fee is paid, IdeaLink automatically processes your submission. You'll receive a confirmation email, and your idea will be live on the platform within 24-48 hours. You can track all activity, investments, and progress through your Creator Dashboard.
+                        </p>
+                        <a href="how-platform-connects.html" style="color: var(--primary-green); font-size: 0.9rem; text-decoration: none; font-weight: 600;">Learn more about how the platform connects ideas with investors →</a>
+                    </div>
+                </div>
             </div>
 
-            <div class="form-group">
-                <label>Category *</label>
-                <select>
-                    <option value="">Select a category</option>
-                    <option value="tech">Technology</option>
-                    <option value="healthcare">Healthcare</option>
-                    <option value="finance">Finance</option>
-                    <option value="education">Education</option>
-                    <option value="sustainability">Sustainability</option>
-                    <option value="other">Other</option>
-                </select>
+            <div class="form-footer" style="margin-top: 2rem;">
+                <a href="creators.html">← Back to Dashboard</a>
+                <span style="margin: 0 1rem;">|</span>
+                <a href="how-to-pitch-idea.html">View Full Tutorial</a>
             </div>
+        </div>
 
-            <div class="form-group">
-                <label>Description *</label>
-                <textarea placeholder="Describe your idea in detail. What problem does it solve? What makes it unique?"></textarea>
-            </div>
-
-            <div class="form-group">
-                <label>Funding Goal (₱) *</label>
-                <input type="number" min="55000" step="55000" placeholder="Minimum ₱55,000">
-            </div>
-
-            <div class="form-group">
-                <label>Timeline</label>
-                <input type="text" placeholder="e.g., 6 months, 1 year">
-            </div>
-
-            <div class="form-group">
-                <label>Your Experience</label>
-                <textarea placeholder="Tell investors about your background and relevant experience"></textarea>
-            </div>
-
-            <div class="form-group">
-                <label>Contact Email *</label>
-                <input type="email" placeholder="your.email@example.com">
-            </div>
-
-            <button type="submit" class="btn-full">Submit Idea</button>
-        </form>
-
-        <div class="form-footer">
-            <a href="creators.html">← Back to Dashboard</a>
+        <div style="background: var(--bg-green); padding: 2rem; border-radius: 15px; margin-top: 2rem;">
+            <h3 style="color: var(--dark-green); margin-bottom: 1rem;">💡 Pro Tips</h3>
+            <ul style="color: var(--text-dark); line-height: 1.8; padding-left: 1.5rem;">
+                <li style="margin-bottom: 0.5rem;"><strong>Be concise but thorough:</strong> Investors appreciate clarity and detail</li>
+                <li style="margin-bottom: 0.5rem;"><strong>Use data:</strong> Support your claims with research and statistics</li>
+                <li style="margin-bottom: 0.5rem;"><strong>Be honest:</strong> Transparency builds trust with potential investors</li>
+                <li style="margin-bottom: 0.5rem;"><strong>Update regularly:</strong> Keep your pitch current with progress updates</li>
+                <li><strong>Engage with investors:</strong> Respond promptly to questions and inquiries</li>
+            </ul>
         </div>
     </div>
 
